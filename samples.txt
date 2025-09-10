@@ -1,0 +1,11 @@
+1, Snare.wav;
+2, Kick.wav;
+3, Clap.wav;
+4, Open-Hat.wav;
+5, Closed-Hat.wav;
+6, Phaser.wav;
+7, Bic.wav;
+8, Tamb.wav;
+9, Stick.wav;
+10, Water.wav;
+11, Dominos.wav;
